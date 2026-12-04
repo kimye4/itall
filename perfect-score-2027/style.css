@@ -168,6 +168,7 @@ html:has(.modal[open]) { overflow: hidden; }
 .acc__num { flex: none; display: flex; align-items: center; justify-content: center; width: calc(56 * var(--u)); height: calc(40 * var(--u)); font-family: "GmarketSans", sans-serif; font-size: calc(32 * var(--u)); font-weight: 700; line-height: 1.429; letter-spacing: .0145em; color: var(--neutral-60); white-space: nowrap; transition: color .3s var(--ease); }
 .acc__item.is-open .acc__num { color: var(--text-strong); }
 .acc__q { flex: 1; min-width: 0; font-size: calc(18 * var(--u)); font-weight: 600; line-height: 1.445; letter-spacing: -.0002em; color: var(--text-strong); }
+.acc__q em { font-style: normal; color: var(--primary-strong); }
 .acc__chev { flex: none; width: calc(28 * var(--u)); height: calc(28 * var(--u)); transition: transform .3s var(--ease); }
 .acc__item.is-open .acc__chev { transform: rotate(180deg); }
 .acc__panel { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows .35s var(--ease), opacity .3s var(--ease); }
