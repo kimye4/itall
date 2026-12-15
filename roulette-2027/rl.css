@@ -32,7 +32,9 @@
 /* ───────── 경품·안내 (sec_2 · 벽돌 배경) ───────── */
 .rl-body { display: flex; flex-direction: column; gap: calc(80 * var(--u)); padding: 0 calc(180 * var(--u)) calc(120 * var(--u));
   background: url("assets/bg_sec2_pc.webp") center top / 100% auto repeat-y, var(--brick); }
-.rl-card, .rl-info { box-shadow: 9px 23px 40px rgba(0, 0, 0, .65); }
+.rl-card { box-shadow: 9px 23px 40px rgba(0, 0, 0, .65); }
+/* 상세 정보+유의사항: 시안처럼 두 카드 모양을 따라 그림자 (사각 그림자가 카드 사이 모서리에 비치지 않게) */
+.rl-info { filter: drop-shadow(9px 23px 20px rgba(0, 0, 0, .65)); }
 .rl-card { display: flex; flex-direction: column; align-items: center; gap: calc(32 * var(--u)); padding: calc(40 * var(--u)) calc(32 * var(--u)); border-radius: calc(36 * var(--u)); background: #fff; }
 .rl-pill { padding: calc(5 * var(--u)) calc(20 * var(--u)); border-radius: 60px; background: var(--red); font-size: calc(24 * var(--u)); font-weight: 600; line-height: 1.45; letter-spacing: -.023em; color: #fff; }
 
@@ -101,7 +103,9 @@
 
   .rl-body { gap: calc(60 * var(--u)); align-items: center; padding: 0 calc(20 * var(--u)) calc(60 * var(--u));
     background: url("assets/bg_sec2_mo.webp") center top / max(100%, calc(390 * var(--u))) auto repeat-y, var(--brick); }
-  .rl-card, .rl-info { width: 100%; max-width: calc(350 * var(--u)); box-shadow: 4px 12px 24px rgba(0, 0, 0, .5); }
+  .rl-card, .rl-info { width: 100%; max-width: calc(350 * var(--u)); }
+  .rl-card { box-shadow: 4px 12px 24px rgba(0, 0, 0, .5); }
+  .rl-info { filter: drop-shadow(4px 12px 12px rgba(0, 0, 0, .5)); }
   .rl-card { gap: calc(24 * var(--u)); padding: calc(32 * var(--u)) calc(20 * var(--u)); border-radius: calc(16 * var(--u)); }
   .rl-card + .rl-card { gap: calc(40 * var(--u)); }
   .rl-pill { padding: calc(4 * var(--u)) calc(20 * var(--u)); font-size: calc(20 * var(--u)); line-height: 1.4; letter-spacing: -.012em; }
