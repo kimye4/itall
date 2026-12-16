@@ -177,6 +177,8 @@ html:has(.modal[open]) { overflow: hidden; }
 .acc__body { display: flex; flex-direction: column; gap: calc(24 * var(--u)); padding: 0 calc(32 * var(--u)) calc(32 * var(--u)); }
 /* 질문과 답변 사이 구분선 (시안: 선 아래 16 간격) */
 .acc__body::before { content: ""; flex: none; height: 1px; margin-bottom: calc(-8 * var(--u)); background: #e2aaa5; }
+/* 성적 카드(표)로 시작하는 답변은 선 아래 24 간격 (시안 Q3 · 펼침) */
+.acc__body:has(> .scores:first-child)::before { margin-bottom: 0; }
 .acc__text { display: flex; flex-direction: column; gap: calc(8 * var(--u)); width: 100%; }
 .acc__text p { font-size: max(13px, calc(16 * var(--u))); font-weight: 400; line-height: 1.5; letter-spacing: .0057em; color: var(--text-normal); }
 .acc__text strong { font-weight: 600; color: var(--primary-strong); }
