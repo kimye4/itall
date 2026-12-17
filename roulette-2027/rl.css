@@ -8,8 +8,8 @@
 /* 키비주얼 1216×761 */
 .rl-kv img { display: block; width: 100%; height: auto; }
 .rl-kv__box { position: relative; }
-/* 키비주얼 안 흰색 띠(자세히 보러가기) 클릭 영역 — PC 1216×705 기준 232,101 / 752×49 */
-.rl-kv__link { position: absolute; left: 19.08%; top: 14.33%; width: 61.84%; height: 6.95%; border-radius: 999px; font-size: 0; color: transparent; overflow: hidden; }
+/* 키비주얼 안 흰색 띠(자세히 보러가기) 클릭 영역 — PC 1216×705 기준 232,106 / 752×49 */
+.rl-kv__link { position: absolute; left: 19.08%; top: 15.04%; width: 61.84%; height: 6.95%; border-radius: 999px; font-size: 0; color: transparent; overflow: hidden; }
 .rl-kv__link:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
 
 /* ───────── 룰렛 (sec_1 · 랜턴 벽돌 배경) ───────── */
